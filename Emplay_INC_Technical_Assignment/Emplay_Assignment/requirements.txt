@@ -1,0 +1,9 @@
+beautifulsoup4
+pymupdf
+spacy
+sentence-transformers
+faiss-cpu
+transformers
+torch
+tqdm
+regex
